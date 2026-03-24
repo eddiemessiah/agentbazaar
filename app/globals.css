@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .grid-bg {
+    background-image: radial-gradient(circle at 1px 1px, #aa00ff15 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  .node-glow {
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.08);
+  }
+}
+
+body {
+  min-height: max(884px, 100dvh);
+}

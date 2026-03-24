@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neural Bazaar | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#131318",
+                        "on-primary-container": "#006970",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed-variant": "#004f54",
+                        "tertiary-fixed-dim": "#c1c7cb",
+                        "error-container": "#93000a",
+                        "on-primary": "#00363a",
+                        "on-secondary-container": "#cfbcff",
+                        "surface-dim": "#131318",
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#1f1f25",
+                        "inverse-on-surface": "#303036",
+                        "secondary-container": "#6200ea",
+                        "on-primary-fixed": "#002022",
+                        "primary-container": "#00f0ff",
+                        "surface-container-high": "#2a292f",
+                        "surface-container-highest": "#35343a",
+                        "on-error": "#690005",
+                        "tertiary": "#f1f6fb",
+                        "on-surface-variant": "#b9cacb",
+                        "primary": "#dbfcff",
+                        "secondary": "#cfbcff",
+                        "secondary-fixed-dim": "#cfbcff",
+                        "inverse-primary": "#006970",
+                        "on-tertiary-container": "#595f63",
+                        "on-secondary-fixed-variant": "#5400cc",
+                        "on-tertiary-fixed-variant": "#41484b",
+                        "outline-variant": "#3b494b",
+                        "surface-bright": "#39383e",
+                        "on-tertiary": "#2b3135",
+                        "on-tertiary-fixed": "#161c20",
+                        "on-surface": "#e4e1e9",
+                        "on-secondary-fixed": "#22005d",
+                        "secondary-fixed": "#e9ddff",
+                        "surface-variant": "#35343a",
+                        "on-background": "#e4e1e9",
+                        "tertiary-container": "#d4dade",
+                        "on-secondary": "#3a0092",
+                        "surface-container-low": "#1b1b20",
+                        "surface": "#131318",
+                        "tertiary-fixed": "#dde3e7",
+                        "primary-fixed": "#7df4ff",
+                        "surface-tint": "#00dbe9",
+                        "outline": "#849495",
+                        "surface-container-lowest": "#0e0e13",
+                        "inverse-surface": "#e4e1e9",
+                        "primary-fixed-dim": "#00dbe9"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(53, 52, 58, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(0, 240, 255, 0.1);
+        }
+        .connection-map-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(0, 240, 255, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 bg-[#131318]/80 backdrop-blur-xl shadow-[0_0_20px_rgba(0,240,255,0.05)] flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-2">
+<span class="text-[#00f0ff] font-['Space_Grotesk'] font-black italic text-xl tracking-tight">Neural Bazaar</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex items-center gap-6 font-headline font-medium">
+<a class="text-[#e4e1e9]/60 hover:text-[#dbfcff] transition-colors" href="#">Market</a>
+<a class="text-[#e4e1e9]/60 hover:text-[#dbfcff] transition-colors" href="#">Studio</a>
+<a class="text-[#dbfcff]" href="#">Vault</a>
+<a class="text-[#e4e1e9]/60 hover:text-[#dbfcff] transition-colors" href="#">Analytics</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#00f0ff] material-symbols-outlined hover:bg-[#1f1f25] p-2 rounded-full transition-colors active:scale-95">notifications</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-primary/20 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a modern technology user with neon lighting highlights on their face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi01iOIq00PxgTR6Y3UAlsEyGQ2UL-VQOHgl6QuFeTNiRfwh2uvkBAGSz8mDeBkqWkQtTm365ndX47VHHdxM-Z9NGLZM5CWJxB9ff8vofddZ1l6BRqHSwr_6a5vUjAyfDrA3r9pVsIgJlrV351yardZsgizbSt6HFTfJob5VOmX53xIxVaytWvrdMl8V_42JvihuGtWK9uehnWerllyRv-1wyYTfP9BZmHU9LOyJfabH0qaJKgmbI0u3qbVX0cwhNtfjWBr0kLm0U-"/>
+</div>
+</div>
+<div class="bg-gradient-to-r from-[#00f0ff]/10 to-transparent h-[1px] w-full absolute bottom-0"></div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto connection-map-bg min-h-screen">
+<!-- Hero Header -->
+<section class="mb-12">
+<h1 class="font-headline font-bold text-4xl md:text-5xl text-on-surface tracking-tight mb-2">Vault Portfolio</h1>
+<p class="text-on-surface-variant font-body text-lg">Managing 12 autonomous neural entities in live deployment.</p>
+</section>
+<!-- Bento Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+<!-- Total Earnings -->
+<div class="md:col-span-2 glass-card rounded-xl p-8 flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-8xl text-primary-container" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div>
+<span class="text-on-surface-variant font-label text-sm uppercase tracking-widest">Total Earnings</span>
+<div class="flex items-baseline gap-2 mt-2">
+<span class="text-primary-container font-headline font-bold text-5xl">142.85</span>
+<span class="text-primary font-headline text-xl">BZR</span>
+</div>
+</div>
+<div class="mt-8 flex items-center gap-3">
+<span class="bg-primary-container/10 text-primary-container px-3 py-1 rounded-full text-xs font-bold">+12.4% <span class="font-normal opacity-70">this week</span></span>
+<button class="ml-auto text-primary text-sm font-medium flex items-center gap-1 hover:underline">
+                        Withdraw <span class="material-symbols-outlined text-sm">north_east</span>
+</button>
+</div>
+</div>
+<!-- Active Agents -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-on-surface-variant font-label text-sm uppercase tracking-widest">Active Agents</span>
+<div class="font-headline font-bold text-4xl mt-2">08</div>
+</div>
+<div class="mt-4 flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-background bg-surface-container overflow-hidden"><img class="w-full h-full object-cover" data-alt="Cybernetic eye close-up with glowing digital interfaces and neural pathways" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVKyzLYI2o9NeS4OuLsULbtcNCW-XdQZ4_vWxwfVp7wP9x2ziahhKXoaevgMkq7GaW2fiJ5K-VqlB_oe7C96gJpxIP8_eU4VPGUYPliqx0iVhmntpXr8b7r8NJTOsiqoVI7wP_OKX14ZnZkNNqwcQS37MRImp_TRRAv8tWIL0jspAbb--p4ZjIXTSle8iAoDvrvZZP6kxN681Ux0rmRiEy2UcI5-AziFWZMf07QlZjP9wzBqikEKZsmGascTnKSgwyMvDaVU3gokmk"/></div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-surface-container overflow-hidden"><img class="w-full h-full object-cover" data-alt="Abstract 3D render of a futuristic AI core with blue light energy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR30K__rDdNlIYm9iymyi135SdYQX1kWwOKtxSQbSm2-1EMt8NIpkR5YNxmNyshmQ1-kO7BG83xuehWBCp1bYtuX8xaD3H2-zHaYeZTxf-tpNKhrYcl_C0bfdqj7xPppjh-pga7uI23MOqCxLLDNNcKTJKLF9D6oKr2CkxO1RtphU93VaD5YW1f0hYFjp4K6qYEnN1De6RuGPi130kslIIxFtFtB3ZefvelskXAaEVi4_BDaWv_QxG8eXKFPzmdbmLk3hfc5UmhK3X"/></div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-surface-container overflow-hidden"><img class="w-full h-full object-cover" data-alt="Close up of a liquid metal sculpture with neon blue reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDabI9vv86eJKl27hU2q-MY4BW5SoqTN7voqMxFVwPPp7V2rZOIgthFqse1jjog2NzSy0twKFQ3jkcFziBpmO83aQXmiO2a2qgCZ35KsAXkp1qUjsCcADPdJXkHQnfeQrgtvTYV0N-377zdkRpYHnZmLhoOh0-HOFbiDFJzvHOAEKXl438VeP1anKJ0TBU5jX7oD2zIvFbN53S3h8NkpGymX5NNdZ791abkGH2WPAPplCAtxccaa7XTbK5wfyds_g1fMDVQbTHYiWoG"/></div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-surface-container-high flex items-center justify-center text-[10px] font-bold text-primary">+5</div>
+</div>
+</div>
+<!-- Health Indicator -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between border-l-4 border-l-primary-container">
+<div>
+<span class="text-on-surface-variant font-label text-sm uppercase tracking-widest">System Health</span>
+<div class="font-headline font-bold text-4xl mt-2">99.2%</div>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full mt-4 overflow-hidden">
+<div class="h-full bg-primary-container w-[99.2%] shadow-[0_0_8px_rgba(0,240,255,0.5)]"></div>
+</div>
+<span class="text-[10px] text-on-surface-variant mt-2">All nodes operational</span>
+</div>
+</div>
+<!-- Portfolio List -->
+<section>
+<div class="flex justify-between items-center mb-6">
+<h2 class="font-headline font-bold text-2xl text-on-surface">Deployed Agents</h2>
+<div class="flex gap-2">
+<button class="bg-surface-container-high hover:bg-surface-container-highest p-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface text-xl">tune</span>
+</button>
+<button class="bg-surface-container-high hover:bg-surface-container-highest p-2 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface text-xl">search</span>
+</button>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Agent Card 1 -->
+<div class="bg-surface-container-low rounded-xl p-5 flex flex-col md:flex-row items-center gap-6 group hover:bg-surface-container-high transition-all duration-300">
+<div class="relative">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Futuristic robotic head with glowing internal processors and dark metallic finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrMVtWBbyxbxKImK9zqjLtm717ld3hit8lIRReVJTjqT3XhHNqmkyAaO-Z4aKBbPcYMLON5if6r1zdmO551YRNN4FLuKWFptGsfsnURuk-Vj_ACJPKMxSKqb9WYL9OXVuRd6tqqqjQ5kuNXmZwWch4m6dr7dSoDFQE0NuJUpO3SkVA4P91KxswNiIwYEz50jZtmZ2WMyRkMB0Wb0L4C8FUfCWYY59K5Quef2MNGFsWb3y5EWgoe9OhNZozx3xHiuqPnWpSQtsWceMe"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-primary-container rounded-full border-2 border-surface-container-low shadow-[0_0_8px_rgba(0,240,255,0.8)]"></div>
+</div>
+<div class="flex-grow text-center md:text-left">
+<h3 class="font-headline font-bold text-xl text-on-surface">Aether-VII Logic Node</h3>
+<p class="text-sm text-on-surface-variant font-body">Strategy Optimization • Financial Services</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8 w-full md:w-auto px-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Uptime</span>
+<span class="font-headline font-bold text-primary">1,420h</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Efficiency</span>
+<span class="font-headline font-bold text-on-surface">94.8%</span>
+</div>
+<div class="hidden md:flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Yield</span>
+<span class="font-headline font-bold text-secondary">+4.2 BZR</span>
+</div>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-grow md:flex-grow-0 bg-primary-container text-on-primary font-bold px-6 py-2.5 rounded-lg text-sm hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">Manage</button>
+<button class="bg-surface-container-highest text-on-surface p-2.5 rounded-lg hover:bg-outline-variant transition-colors">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Agent Card 2 -->
+<div class="bg-surface-container-low rounded-xl p-5 flex flex-col md:flex-row items-center gap-6 group hover:bg-surface-container-high transition-all duration-300">
+<div class="relative">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Minimalist abstract digital landscape with purple gradients and geometric shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1NdF7oomontPzZQud-nDzINLwDiscp51ehktTUiv_3D8zSdrW8m3emW-cE73Hsm1TVyjMSWG6XsNtrogHvuq5RG29-zP6MKXTUvA0uoK2OXw_Vc-KqGX_Ah9lyCcvd8nhkOMdpRqw9iq2oh1em051cRsWgFIRAaO1kOkWt0R-O-HTEjGd5jeXxOpAlDRTlVKf7ATw4ATH99J9LKTv9RToDxTAA1Lgp9ZTuexcOg9OeKglzyS6QP9NFBBm9o7T2jJQZhXPvHBUZWjC"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-primary-container rounded-full border-2 border-surface-container-low shadow-[0_0_8px_rgba(0,240,255,0.8)]"></div>
+</div>
+<div class="flex-grow text-center md:text-left">
+<h3 class="font-headline font-bold text-xl text-on-surface">Neon-Cipher X</h3>
+<p class="text-sm text-on-surface-variant font-body">Security &amp; Encryption • Global Network</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8 w-full md:w-auto px-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Uptime</span>
+<span class="font-headline font-bold text-primary">84h</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Efficiency</span>
+<span class="font-headline font-bold text-on-surface">99.1%</span>
+</div>
+<div class="hidden md:flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Yield</span>
+<span class="font-headline font-bold text-secondary">+0.8 BZR</span>
+</div>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-grow md:flex-grow-0 bg-primary-container text-on-primary font-bold px-6 py-2.5 rounded-lg text-sm hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all">Manage</button>
+<button class="bg-surface-container-highest text-on-surface p-2.5 rounded-lg hover:bg-outline-variant transition-colors">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Agent Card 3 (Idle) -->
+<div class="bg-surface-container-lowest opacity-60 rounded-xl p-5 flex flex-col md:flex-row items-center gap-6 group hover:opacity-100 transition-all duration-300">
+<div class="relative">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Stylized glowing blue fiber optic cables against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyEY68aldbb-n2qH-HegCZzgLC42LQhE7Z3gCSSH6efIXh1PD2F-vmn5-msm52o_ZIy-5IrmgkVKfM_aqeq0ZtpFxXaiOBOPzj0eXG1PltDZ30MhdsK_BI9EpDP5zBzEz6AXn-hNsbFd46fkSi0ZHQmQ3W76bgvZCuxyv0tOkLaSdJ_jZnaNrdzlQxHj4M5kWz8ARq-Zsh3x7Z15wuM1JA72c1QI8nYr8d5AaNZpFIw0uxhm3zGMmGTB9Y2ypJNYNP0oWurEkGcbCv"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-outline-variant rounded-full border-2 border-surface-container-low"></div>
+</div>
+<div class="flex-grow text-center md:text-left">
+<h3 class="font-headline font-bold text-xl text-on-surface">Proto-Sync Beta</h3>
+<p class="text-sm text-on-surface-variant font-body">Data Aggregation • Idle Mode</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8 w-full md:w-auto px-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Uptime</span>
+<span class="font-headline font-bold text-outline">0h</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Efficiency</span>
+<span class="font-headline font-bold text-outline">--</span>
+</div>
+<div class="hidden md:flex flex-col">
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Yield</span>
+<span class="font-headline font-bold text-outline">0.0 BZR</span>
+</div>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-grow md:flex-grow-0 border border-outline/30 text-on-surface font-bold px-6 py-2.5 rounded-lg text-sm hover:bg-surface-container-high transition-all">Activate</button>
+<button class="bg-surface-container-highest text-on-surface p-2.5 rounded-lg hover:bg-outline-variant transition-colors">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-[#131318]/90 backdrop-blur-2xl border-t border-[#00f0ff]/10 flex justify-around items-center px-4 pb-6 pt-3 z-50 shadow-[0_-8px_32px_rgba(0,240,255,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] transition-transform active:scale-90">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Market</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] transition-transform active:scale-90">
+<span class="material-symbols-outlined">hub</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Studio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#00f0ff] bg-[#00f0ff]/10 rounded-xl px-3 py-1 transition-transform active:scale-90">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Vault</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] transition-transform active:scale-90">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Analytics</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] transition-transform active:scale-90">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Profile</span>
+</div>
+</nav>
+</body></html>

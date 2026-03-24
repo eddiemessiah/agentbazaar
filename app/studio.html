@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neural Bazaar | Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#131318",
+                        "on-primary-container": "#006970",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed-variant": "#004f54",
+                        "tertiary-fixed-dim": "#c1c7cb",
+                        "error-container": "#93000a",
+                        "on-primary": "#00363a",
+                        "on-secondary-container": "#cfbcff",
+                        "surface-dim": "#131318",
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#1f1f25",
+                        "inverse-on-surface": "#303036",
+                        "secondary-container": "#6200ea",
+                        "on-primary-fixed": "#002022",
+                        "primary-container": "#00f0ff",
+                        "surface-container-high": "#2a292f",
+                        "surface-container-highest": "#35343a",
+                        "on-error": "#690005",
+                        "tertiary": "#f1f6fb",
+                        "on-surface-variant": "#b9cacb",
+                        "primary": "#dbfcff",
+                        "secondary": "#cfbcff",
+                        "secondary-fixed-dim": "#cfbcff",
+                        "inverse-primary": "#006970",
+                        "on-tertiary-container": "#595f63",
+                        "on-secondary-fixed-variant": "#5400cc",
+                        "on-tertiary-fixed-variant": "#41484b",
+                        "outline-variant": "#3b494b",
+                        "surface-bright": "#39383e",
+                        "on-tertiary": "#2b3135",
+                        "on-tertiary-fixed": "#161c20",
+                        "on-surface": "#e4e1e9",
+                        "on-secondary-fixed": "#22005d",
+                        "secondary-fixed": "#e9ddff",
+                        "surface-variant": "#35343a",
+                        "on-background": "#e4e1e9",
+                        "tertiary-container": "#d4dade",
+                        "on-secondary": "#3a0092",
+                        "surface-container-low": "#1b1b20",
+                        "surface": "#131318",
+                        "tertiary-fixed": "#dde3e7",
+                        "primary-fixed": "#7df4ff",
+                        "surface-tint": "#00dbe9",
+                        "outline": "#849495",
+                        "surface-container-lowest": "#0e0e13",
+                        "inverse-surface": "#e4e1e9",
+                        "primary-fixed-dim": "#00dbe9"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .grid-bg {
+            background-image: radial-gradient(circle at 1px 1px, #00f0ff15 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .node-glow {
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.08);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary overflow-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131318]/80 backdrop-blur-xl shadow-[0_0_20px_rgba(0,240,255,0.05)] flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-primary/20 flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Cyberpunk style neon avatar portrait of a futuristic digital entity with glowing circuits and a mysterious expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP6FdnOPdayQYzRF2n6hzo2LdlK3gCVCDCUrrd0xzzL0GsG7bxehKUsyKyanj9plwFFQFxqxaZou059UPlfSDU2hfH286KfHjf8b8rgud_PnOoyxPsh4eZCQoKxVJhuMbDXDNm8w-H-jdg_AWovFnWKQEGwE0nxXCSbNnF0hZIx4cLWzmLbZOcqkXLQxKRqEXBuKZig4FJDSoA2njRhqHH9cpNNG5CEh1IJOA9T1EzpsFyYNmInHQkcX7HFYVfJs1Q3Ik_jxR_hgKr"/>
+</div>
+<h1 class="text-[#00f0ff] font-['Space_Grotesk'] font-black italic text-xl tracking-tight">Neural Bazaar</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#00f0ff] hover:bg-[#1f1f25] transition-colors active:scale-95 duration-200 p-2 rounded-full">notifications</button>
+</div>
+<div class="bg-gradient-to-r from-[#00f0ff]/10 to-transparent h-[1px] w-full absolute bottom-0"></div>
+</header>
+<!-- Studio Canvas -->
+<main class="relative w-full h-screen grid-bg pt-16 pb-24 overflow-hidden">
+<!-- Connection Lines (SVG) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none opacity-40">
+<defs>
+<lineargradient id="grad1" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" style="stop-color:#00f0ff;stop-opacity:0.2"></stop>
+<stop offset="50%" style="stop-color:#00f0ff;stop-opacity:0.8"></stop>
+<stop offset="100%" style="stop-color:#00f0ff;stop-opacity:0.2"></stop>
+</lineargradient>
+</defs>
+<path d="M 120 220 Q 200 220, 200 340" fill="transparent" stroke="url(#grad1)" stroke-width="2"></path>
+<path d="M 280 380 Q 350 380, 280 500" fill="transparent" stroke="url(#grad1)" stroke-width="2"></path>
+</svg>
+<!-- Nodes Layer -->
+<div class="relative w-full h-full p-6">
+<!-- LLM Node -->
+<div class="absolute top-12 left-8 w-48 surface-container-high rounded-xl border border-primary/10 p-4 node-glow backdrop-blur-md bg-surface-container-high/60">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container">psychology</span>
+</div>
+<div>
+<p class="font-headline font-bold text-sm tracking-wide text-primary">LLM Node</p>
+<p class="text-[10px] text-on-surface/50 font-medium">GPT-4o / Active</p>
+</div>
+</div>
+<div class="space-y-2">
+<div class="h-1.5 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full w-3/4 bg-primary-container"></div>
+</div>
+<p class="text-[9px] text-on-surface/40 uppercase tracking-widest">Processing Logic</p>
+</div>
+</div>
+<!-- Memory Node -->
+<div class="absolute top-[340px] right-8 w-44 surface-container-high rounded-xl border border-secondary/10 p-4 node-glow backdrop-blur-md bg-surface-container-high/60">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">database</span>
+</div>
+<div>
+<p class="font-headline font-bold text-sm tracking-wide text-secondary">Memory</p>
+<p class="text-[10px] text-on-surface/50 font-medium">Vector DB</p>
+</div>
+</div>
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-secondary/40"></div>
+<div class="w-2 h-2 rounded-full bg-secondary/40"></div>
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+</div>
+</div>
+<!-- Action Node -->
+<div class="absolute bottom-32 left-10 w-52 surface-container-high rounded-xl border border-primary/10 p-4 node-glow backdrop-blur-md bg-surface-container-high/60">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container">bolt</span>
+</div>
+<div>
+<p class="font-headline font-bold text-sm tracking-wide text-primary">Action Node</p>
+<p class="text-[10px] text-on-surface/50 font-medium">API Webhook</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest/50 rounded-lg p-2 border-l-2 border-primary-container">
+<code class="text-[10px] text-primary/70 font-mono">POST /v1/execute</code>
+</div>
+</div>
+</div>
+<!-- Float Toolbar (Mobile Centered) -->
+<div class="fixed bottom-28 left-1/2 -translate-x-1/2 w-[90%] max-w-md flex items-center justify-between bg-surface-container-highest/80 backdrop-blur-2xl rounded-2xl border border-outline-variant/20 p-2 shadow-2xl z-40">
+<div class="flex gap-1">
+<button class="w-12 h-12 flex items-center justify-center rounded-xl hover:bg-surface-container-high text-on-surface/60 hover:text-primary transition-all">
+<span class="material-symbols-outlined">add_box</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-xl hover:bg-surface-container-high text-on-surface/60 hover:text-primary transition-all">
+<span class="material-symbols-outlined">auto_fix</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-xl hover:bg-surface-container-high text-on-surface/60 hover:text-primary transition-all">
+<span class="material-symbols-outlined">settings_input_component</span>
+</button>
+</div>
+<button class="bg-primary-container text-on-primary font-headline font-bold text-xs px-6 py-3 rounded-xl flex items-center gap-2 active:scale-95 transition-transform shadow-[0_0_15px_rgba(0,240,255,0.3)]">
+                Publish Agent
+                <span class="material-symbols-outlined text-sm">rocket_launch</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#131318]/90 backdrop-blur-2xl border-t border-[#00f0ff]/10 z-50">
+<a class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Market</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#00f0ff] bg-[#00f0ff]/10 rounded-xl px-3 py-1 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">hub</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Studio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Vault</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Analytics</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e4e1e9]/40 hover:text-[#dbfcff] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide">Profile</span>
+</a>
+</nav>
+<!-- Visual Accents -->
+<div class="fixed top-24 -right-24 w-64 h-64 bg-primary/5 blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-32 -left-24 w-80 h-80 bg-secondary/5 blur-[140px] pointer-events-none"></div>
+</body></html>
